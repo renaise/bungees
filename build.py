@@ -4,7 +4,7 @@ import json, pathlib, re, sys
 here = pathlib.Path(__file__).parent
 src = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else here.parent / "Websites/bungees.codexfoundry.com/src/roster.json"
 r = json.loads(src.read_text())
-VERSION, URL, SITE = "1.0.1", r["mcp_url"], "https://bungees.codexfoundry.com"
+VERSION, URL, SITE = "1.1.0", r["mcp_url"], "https://bungees.codexfoundry.com"
 SAY = "Mother reads a request and hands it to one of six bungees. Your agent does the work inside its rules."
 by = {"name": "Codex Foundry", "url": "https://codexfoundry.com"}
 def put(path, value):
@@ -48,6 +48,28 @@ put("README.md", f"""# bungees
 
 Site: {SITE}
 
+## Clone it and make it yours
+
+The six are a starting set. Every bungee's name, folder, tasks and rules live in one file, so you can rename them, swap them or add your own.
+
+```
+git clone https://github.com/renaise/bungees.git
+```
+
+1. Open `plugins/bungees/skills/mother/SKILL.md` and edit the list under "The bungees". Change the rules above it if you need to. If you rename a bungee, change its name in the `description` at the top too.
+2. Delete `plugins/bungees/.mcp.json`. That file connects the shared server, which always uses the original six. Without it, Mother picks from your list.
+3. In Claude Code, add your copy instead of ours:
+
+```
+/plugin marketplace add ./bungees
+/plugin install bungees@codex-foundry
+/reload-plugins
+```
+
+The six as they come: {", ".join(f"{d['id']} ({d['folder']})" for d in r["desks"])}.
+
+To use them unchanged, follow the steps for your client below.
+
 ## Claude Code
 
 ```
@@ -88,6 +110,6 @@ The server receives the request you send it and answers with a bungee, its folde
 
 ---
 
-Everything in `plugins/` and `.claude-plugin/` is written by `build.py` from the site's roster.
+Everything in `plugins/` and `.claude-plugin/` is written by `build.py` from the roster behind the site. That roster isn't in this repo, so edit the files directly in your clone.
 """)
 print("bungees", VERSION, "from", src)

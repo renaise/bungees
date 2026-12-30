@@ -19,7 +19,7 @@ The server only chooses. It does no work, stores nothing and sees no files. Send
 
 - **Mother takes every request first.** Mother reads it and hands it to one bungee. Two bungees never share a job.
 - **Each bungee stays in its folder.** opsbun works in Operations and can't write to Development. Crossing folders is a decision, so it goes to a person.
-- **Nothing leaves without a yes.** devbun can draft the proposal or the invoice. A named person approves it before it goes out.
+- **Nothing leaves without a yes.** intelbun can draft the proposal or the invoice. A named person approves it before it goes out.
 - **Every run leaves a receipt.** pmbun writes a note in the project's own folder: what was asked, what changed, how it was checked and what is still open.
 
 ## The bungees
@@ -42,32 +42,32 @@ Runs the calendar, the inbox sweep and the weekly review.
 
 ### devbun · 03 Development
 
-Drafts proposals and chases the ones that haven't had an answer.
+Builds things: prototypes new ideas, makes the real version and runs production.
 
-- Tasks: Proposals, Invoices, Late replies
-- Example: “Which proposals are still waiting on a reply?”
-- Listens for: funder, prospect, proposal, grant, pipeline, invoice, follow up, follow-up, waiting on a reply, budget owner, quote, unanswered
+- Tasks: Prototypes, Builds, Production
+- Example: “Build the first version of this feature”
+- Listens for: build, prototype, develop, development, innovation, innovate, production, produce, manufacture, feature, code, bug, engineer, first version
 
 ### combun · 04 Marketing
 
-Keeps your contacts free of duplicates and drafts what you announce.
+Gets your work out: fits it to each platform, plans the distribution and keeps track of what went where. Nothing is posted until you approve it.
 
-- Tasks: Contacts, Newsletter, Posts
-- Example: “Add yesterday's attendees to my contacts”
-- Listens for: crm, contact, attendee, duplicate, post, newsletter, social, announcement, caption
+- Tasks: Platforms, Distribution, Newsletter
+- Example: “Plan the distribution for this release”
+- Listens for: marketing, campaign, platform, distribution, distribute, channel, publish, syndicate, cross-post, release, post, newsletter, social, announcement, announce, caption
 
-### intelbun · 05 Intelligence
+### intelbun · 05 Back Office
 
-Looks things up and transcribes talks, then files whatever a current project can use.
+Runs the back office: remembers what was decided, records what you own and where it came from, and keeps contacts, proposals and invoices in order. Researches and transcribes what the record is missing.
 
-- Tasks: Research, Talk transcripts
-- Example: “Transcribe this talk and file the useful parts”
-- Listens for: transcribe, transcript, talk, podcast, video, source, research, article, recording, summarize, filed note
+- Tasks: Memory, IP records, Invoices
+- Example: “Remember who owns this artwork and where it came from”
+- Listens for: memory, remember, recall, ip, intellectual property, trademark, copyright, patent, license, licensing, rights, ownership, who owns, provenance, contract, back office, record, crm, contact, attendee, duplicate, funder, prospect, proposal, grant, pipeline, invoice, follow up, follow-up, waiting on a reply, budget owner, quote, unanswered, transcribe, transcript, talk, podcast, video, source, research, article, recording, summarize, filed note
 
 ### sandbun · 06 Sandbox
 
 The experimental sandbox. Tries new tools and rough ideas on copies. Nothing live changes until you approve it.
 
-- Tasks: New tools, Rough ideas
+- Tasks: New tools, Rough ideas, Experiments
 - Example: “Try a new idea on a copy, not the live one”
-- Listens for: test, try, experiment, prompt, new model, new tool, sandbox, prototype, copy of, trial, go live
+- Listens for: test, try, experiment, prompt, new model, new tool, sandbox, copy of, trial, go live
