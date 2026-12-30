@@ -1,0 +1,15 @@
+{
+  "name": "codex-foundry",
+  "description": "Plugins by Codex Foundry.",
+  "owner": {
+    "name": "Codex Foundry",
+    "url": "https://codexfoundry.com"
+  },
+  "plugins": [
+    {
+      "name": "bungees",
+      "source": "./plugins/bungees",
+      "description": "Mother reads a request and hands it to one of six bungees. Your agent does the work inside its rules."
+    }
+  ]
+}

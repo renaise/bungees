@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bungees": {
+      "type": "http",
+      "url": "https://bungees.codexfoundry.com/mcp"
+    }
+  }
+}
