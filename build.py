@@ -4,14 +4,14 @@ import json, pathlib, re, sys
 here = pathlib.Path(__file__).parent
 src = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else here.parent / "Websites/bungees.codexfoundry.com/src/roster.json"
 r = json.loads(src.read_text())
-VERSION, URL, SITE = "1.1.0", r["mcp_url"], "https://bungees.codexfoundry.com"
+VERSION, URL, SITE = "1.1.1", r["mcp_url"], "https://bungees.codexfoundry.com"
 SAY = "Mother reads a request and hands it to one of six bungees. Your agent does the work inside its rules."
 by = {"name": "Codex Foundry", "url": "https://codexfoundry.com"}
 def put(path, value):
     p = here / path; p.write_text(value if isinstance(value, str) else json.dumps(value, indent=2, ensure_ascii=False) + "\n")
 put(".claude-plugin/marketplace.json", {"name": "codex-foundry", "description": "Plugins by Codex Foundry.", "owner": by,
     "plugins": [{"name": "bungees", "source": "./plugins/bungees", "description": SAY}]})
-put("plugins/bungees/.claude-plugin/plugin.json", {"name": "bungees", "version": VERSION, "description": SAY, "author": by, "homepage": SITE,
+put("plugins/bungees/.claude-plugin/plugin.json", {"name": "bungees", "version": VERSION, "description": SAY, "author": by, "homepage": SITE, "license": "MIT",
     "keywords": ["agents", "delegation", "projects", "operations"]})
 put("plugins/bungees/.mcp.json", {"mcpServers": {"bungees": {"type": "http", "url": URL}}})
 names = ", ".join(d["id"] for d in r["desks"])
@@ -107,6 +107,10 @@ Add `{URL}` as a streamable HTTP server. It needs no account or key.
 ## What it sees
 
 The server receives the request you send it and answers with a bungee, its folder and its rules. The code does not store requests, call a model or read files.
+
+## License
+
+MIT. Use it, change it and share it; keep the copyright notice.
 
 ---
 

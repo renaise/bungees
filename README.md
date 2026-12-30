@@ -64,6 +64,10 @@ Add `https://bungees.codexfoundry.com/mcp` as a streamable HTTP server. It needs
 
 The server receives the request you send it and answers with a bungee, its folder and its rules. The code does not store requests, call a model or read files.
 
+## License
+
+MIT. Use it, change it and share it; keep the copyright notice.
+
 ---
 
 Everything in `plugins/` and `.claude-plugin/` is written by `build.py` from the roster behind the site. That roster isn't in this repo, so edit the files directly in your clone.

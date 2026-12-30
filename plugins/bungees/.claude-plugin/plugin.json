@@ -1,12 +1,13 @@
 {
   "name": "bungees",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Mother reads a request and hands it to one of six bungees. Your agent does the work inside its rules.",
   "author": {
     "name": "Codex Foundry",
     "url": "https://codexfoundry.com"
   },
   "homepage": "https://bungees.codexfoundry.com",
+  "license": "MIT",
   "keywords": [
     "agents",
     "delegation",
