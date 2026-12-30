@@ -28,7 +28,7 @@ The server only chooses. It does no work, stores nothing and sees no files. Send
 
 Keeps each project's plan, timeline and open questions current.
 
-- Tasks: Write the plan, Track the dates, List what’s open
+- Tasks: Project briefs, Timelines, Open questions
 - Example: “Update the plan with this week's decisions”
 - Listens for: brief, timeline, milestone, open question, scope, project plan, project status, decision, plan
 
@@ -36,7 +36,7 @@ Keeps each project's plan, timeline and open questions current.
 
 Runs the calendar, the inbox sweep and the weekly review.
 
-- Tasks: Book the time, Sort the inbox, Review the week
+- Tasks: Calendar, Inbox, Weekly review
 - Example: “Sort today's inbox and tell me what needs me”
 - Listens for: calendar, schedule, reschedule, inbox, email, weekly review, meeting time, deadline, urgent, remind, reminder
 
@@ -44,7 +44,7 @@ Runs the calendar, the inbox sweep and the weekly review.
 
 Drafts proposals and chases the ones that haven't had an answer.
 
-- Tasks: Draft proposals, Chase replies, Write follow-ups
+- Tasks: Proposals, Invoices, Late replies
 - Example: “Which proposals are still waiting on a reply?”
 - Listens for: funder, prospect, proposal, grant, pipeline, invoice, follow up, follow-up, waiting on a reply, budget owner, quote, unanswered
 
@@ -52,7 +52,7 @@ Drafts proposals and chases the ones that haven't had an answer.
 
 Keeps your contacts free of duplicates and drafts what you announce.
 
-- Tasks: Add contacts, Merge duplicates, Draft posts
+- Tasks: Contacts, Newsletter, Posts
 - Example: “Add yesterday's attendees to my contacts”
 - Listens for: crm, contact, attendee, duplicate, post, newsletter, social, announcement, caption
 
@@ -60,7 +60,7 @@ Keeps your contacts free of duplicates and drafts what you announce.
 
 Looks things up and transcribes talks, then files whatever a current project can use.
 
-- Tasks: Research a topic, Transcribe talks, File the notes
+- Tasks: Research, Talk transcripts
 - Example: “Transcribe this talk and file the useful parts”
 - Listens for: transcribe, transcript, talk, podcast, video, source, research, article, recording, summarize, filed note
 
@@ -68,6 +68,6 @@ Looks things up and transcribes talks, then files whatever a current project can
 
 The experimental sandbox. Tries new tools and rough ideas on copies. Nothing live changes until you approve it.
 
-- Tasks: Try new ideas, Test on a copy, Keep what works
+- Tasks: New tools, Rough ideas
 - Example: “Try a new idea on a copy, not the live one”
 - Listens for: test, try, experiment, prompt, new model, new tool, sandbox, prototype, copy of, trial, go live

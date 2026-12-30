@@ -4,7 +4,7 @@ import json, pathlib, re, sys
 here = pathlib.Path(__file__).parent
 src = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else here.parent / "Websites/bungees.codexfoundry.com/src/roster.json"
 r = json.loads(src.read_text())
-VERSION, URL, SITE = "1.0.0", r["mcp_url"], "https://bungees.codexfoundry.com"
+VERSION, URL, SITE = "1.0.1", r["mcp_url"], "https://bungees.codexfoundry.com"
 SAY = "Mother reads a request and hands it to one of six bungees. Your agent does the work inside its rules."
 by = {"name": "Codex Foundry", "url": "https://codexfoundry.com"}
 def put(path, value):

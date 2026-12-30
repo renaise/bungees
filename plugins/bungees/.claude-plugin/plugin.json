@@ -1,6 +1,6 @@
 {
   "name": "bungees",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Mother reads a request and hands it to one of six bungees. Your agent does the work inside its rules.",
   "author": {
     "name": "Codex Foundry",
